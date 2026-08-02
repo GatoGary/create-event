@@ -1,0 +1,28 @@
+{
+ "signatures": [
+  {
+   "keyid": "723d7daf24b8bc263d972fbd994865ff6d33eada973911a9e8c10b6c25cda80b",
+   "sig": "4dfa273365dcfdd0d20136ef65c05e59aa7d60489ae96cb9e88e0b1968a81c72edd6848b90c5312104b9f59b8aed93dda61abedbcd53cbdc606206e620fcd603"
+  }
+ ],
+ "signed": {
+  "_type": "targets",
+  "expires": "2026-07-31T20:18:45Z",
+  "spec_version": "1.0.31",
+  "targets": {
+   "mi_app-1.0.0.tar.gz": {
+    "custom": {
+     "tufup": {
+      "required": false
+     },
+     "user": null
+    },
+    "hashes": {
+     "sha256": "1b725ff73b0c0fec82929a4e8d47a697a3fb223f595dbf49572c89a503e4ff62"
+    },
+    "length": 52502626
+   }
+  },
+  "version": 2
+ }
+}

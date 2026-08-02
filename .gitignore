@@ -1,0 +1,8 @@
+.venv/
+keystore/
+__pycache__/
+*.pyc
+dist/
+build/
+*.spec
+repository/targets/
